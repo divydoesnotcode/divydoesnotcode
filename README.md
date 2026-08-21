@@ -1,7 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0f0f,100:1a1a1a&height=120&section=header&text=DIVY%20BAROT&fontSize=42&fontColor=e8e8e8&fontAlignY=55&desc=Full-Stack%20Engineer%20-%20AI%20and%20Automation&descSize=15&descAlignY=80&descColor=999999" width="100%"/>
-
+<img src="banner.svg" width="100%"/>
 <br/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://divydoesnotcode-portfolio-livid-beta.vercel.app)
