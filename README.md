@@ -1,16 +1,31 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**divydoesnotcode/divydoesnotcode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Divy Barot
 
-Here are some ideas to get you started:
+**Full-Stack Engineer** — building production web systems and practical AI/automation tooling
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Portfolio](https://divydoesnotcode-portfolio-livid-beta.vercel.app) · [LinkedIn](https://www.linkedin.com/in/divy-barot) · [X](https://x.com/divydoesnotcode)
+
+</div>
+
+---
+
+### Currently
+
+Building real-world procurement & auction platforms with **Next.js, TypeScript, and Prisma** — plus a growing set of self-directed AI/automation projects, shared in public.
+
+### Stack
+
+`TypeScript` `React` `Next.js` `Node.js` `Prisma` `Material UI` · `Python` `LangGraph` · `n8n`
+
+### Focus areas
+
+- **Frontend architecture** — component design, state management, performance at scale
+- **AI-assisted automation** — agentic workflows, LLM integration, self-hosted pipelines
+- **Design-conscious engineering** — clean UI systems over quick hacks
+
+---
+
+<div align="center">
+<sub>Building in public. Open to interesting problems.</sub>
+</div>
