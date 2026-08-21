@@ -33,15 +33,6 @@ backend       →  Prisma / relational data modeling, API design
 ai/automation →  agentic workflows (LangGraph, CrewAI), n8n pipelines, LLM integration
 ```
 
-<br/>
-
-<div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=divydoesnotcode&show_icons=true&theme=dark&hide_border=true&bg_color=0d0d0d&title_color=e8e8e8&icon_color=888888&text_color=aaaaaa&ring_color=444444"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=divydoesnotcode&layout=compact&theme=dark&hide_border=true&bg_color=0d0d0d&title_color=e8e8e8&text_color=aaaaaa&langs_count=6"/>
-</div>
-
-<br/>
-
 <div align="center">
 <sub>Building in public · open to interesting problems</sub>
 </div>
