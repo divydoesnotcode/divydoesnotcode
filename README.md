@@ -12,7 +12,7 @@
 
 <img src="assets/work-cfo.svg" width="100%" alt="AI Personal CFO: turns financial data into useful insights and actionable decisions. Python, FastAPI, PostgreSQL, LLMs, AI Agents."/>
 
-<img src="assets/work-procurement.svg" width="100%" alt="Procurement and Auction Platform: production workflows with scalable architecture and reliable backend systems. TypeScript, React, Next.js, Node.js, Prisma, PostgreSQL."/>
+<img src="assets/work-procurement.svg" width="100%" alt="Procurement Platform: production workflows with scalable architecture and reliable backend systems. TypeScript, React, Next.js, Node.js, Prisma, PostgreSQL."/>
 
 <img src="assets/how-i-think.svg" width="100%" alt="HOW I THINK: Build useful things. Keep the architecture simple. Ship. Learn. Iterate.  I care less about something that looks impressive in a README and more about something that works in the real world."/>
 
