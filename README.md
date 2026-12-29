@@ -1,146 +1,31 @@
 <div align="center">
-
-<img src="banner.svg" width="100%" alt="Divy Barot — Full-Stack AI Engineer"/>
-
-<br/>
-<br/>
-
-<a href="https://divydoesnotcode-portfolio-livid-beta.vercel.app">
-  <img src="https://img.shields.io/badge/PORTFOLIO-111111?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/divy-barot">
-  <img src="https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-&nbsp;
-<a href="https://x.com/divydoesnotcode">
-  <img src="https://img.shields.io/badge/X-111111?style=for-the-badge&logo=x&logoColor=white"/>
-</a>
-
-<br/>
-<br/>
-
-<h3>Building intelligent systems that actually ship.</h3>
-
-<p>
-Full-Stack AI Engineer · AI Agents · Product Engineering · Automation
-</p>
-
+<img src="assets/banner.svg" width="100%" alt="Divy Barot, Full-Stack AI Engineer. Building intelligent systems that actually ship."/>
+<br/><br/>
+<a href="https://divydoesnotcode-portfolio-livid-beta.vercel.app"><img src="assets/portfolio.svg" width="140" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/divy-barot"><img src="assets/linkedin.svg" width="140" alt="LinkedIn"/></a>
+<a href="https://x.com/divydoesnotcode"><img src="assets/x.svg" width="140" alt="X"/></a>
 </div>
 
----
+<img src="assets/about.svg" width="100%" alt="About: Full-Stack AI Engineer working on procurement and auction platforms; builds AI agents, automation and finance tools."/>
 
-## About
-
-I'm **Divy Barot**, a Full-Stack AI Engineer interested in the intersection of **AI, software engineering, automation, and products**.
-
-I build systems that move beyond demos — from intelligent agents and LLM-powered workflows to production platforms and financial tools.
-
-Currently working on **procurement and auction platforms**, focusing on scalable backend architecture, clean abstractions, and reliable product engineering.
-
-Outside work, I build things I want to exist.
-
-I experiment with **AI agents, automation, personal finance systems, and emerging AI infrastructure** — while documenting what I learn along the way.
-
----
-
-## What I Do
-
-```text
-AI & Agents       →  LLM applications · RAG · Agentic workflows · AI automation
-
-Backend           →  APIs · PostgreSQL · Data modeling · System architecture
-
-Frontend          →  React · Next.js · Component systems · Performance
-
-Automation        →  n8n · APIs · Integrations · AI-powered workflows
-
-Product           →  Ideas → Systems → Products people can actually use
-```
-
----
+<img src="assets/what-i-do.svg" width="100%" alt="What I do: AI and agents, backend, frontend, automation, product."/>
 
 ## Stack
 
 <div align="center">
-
 <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,prisma,postgres,python,flutter,dart,supabase,docker,git,figma,vercel&theme=dark" />
-
 </div>
 
----
+<img src="assets/building.svg" width="100%" alt="Building right now: AI agents, AI Personal CFO, automation infrastructure, product engineering."/>
 
-## Building Right Now
+<img src="assets/work.svg" width="100%" alt="Selected work: AI Personal CFO, and a procurement and auction platform."/>
 
-**01 — AI Agents**
+<img src="assets/how-i-think.svg" width="100%" alt="Build useful things. Keep the architecture simple. Ship. Learn. Iterate."/>
 
-Exploring agentic systems, tool use, context management, memory, and reliable LLM workflows.
-
-**02 — AI Personal CFO**
-
-Building an AI-powered financial system that helps people understand their money, analyze spending, and make better financial decisions.
-
-**03 — Automation Infrastructure**
-
-Building practical AI + automation workflows using n8n, APIs, LLMs, and modern backend infrastructure.
-
-**04 — Product Engineering**
-
-Turning ideas into complete products — architecture, backend, frontend, deployment, and everything in between.
-
----
-
-## Selected Work
-
-### AI Personal CFO
-
-An AI-powered personal finance system designed to turn financial data into useful insights and actionable decisions.
-
-**Python · FastAPI · PostgreSQL · LLMs · AI Agents**
-
----
-
-### Procurement & Auction Platform
-
-Working on production procurement and auction workflows with an emphasis on scalable architecture, clean abstractions, and reliable backend systems.
-
-**TypeScript · React · Next.js · Node.js · Prisma · PostgreSQL**
-
----
-
-## How I Think
-
-> **Build useful things.**  
-> **Keep the architecture simple.**  
-> **Ship. Learn. Iterate.**
-
-I care less about building something that looks impressive in a README and more about building something that **works in the real world**.
-
----
-
-## Beyond Code
-
-I'm interested in more than just technology.
-
-**AI · Business · Finance · Products · Systems · Personal Growth**
-
-I like understanding how things work — then figuring out how they can work better.
-
----
+<img src="assets/beyond-code.svg" width="100%" alt="Beyond code: AI, business, finance, products, systems, personal growth."/>
 
 <div align="center">
-
-<br/>
-
-### Let's build something interesting.
-
-<a href="https://divydoesnotcode-portfolio-livid-beta.vercel.app">
-  <img src="https://img.shields.io/badge/EXPLORE%20MY%20WORK-111111?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-<br/>
-<br/>
-
-<sub>Building in public · Learning relentlessly · Shipping continuously</sub>
-
+<img src="assets/footer.svg" width="100%" alt="Let's build something interesting."/>
+<br/><br/>
+<a href="https://divydoesnotcode-portfolio-livid-beta.vercel.app"><img src="assets/explore.svg" width="220" alt="Explore my work"/></a>
 </div>
