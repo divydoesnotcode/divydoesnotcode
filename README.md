@@ -2,67 +2,20 @@
 
 <p align="center"><a href="https://divydoesnotcode-portfolio-livid-beta.vercel.app"><img src="assets/portfolio.svg" width="160" alt="Portfolio"/></a><a href="https://www.linkedin.com/in/divy-barot"><img src="assets/linkedin.svg" width="160" alt="LinkedIn"/></a><a href="https://x.com/divydoesnotcode"><img src="assets/x.svg" width="160" alt="X"/></a></p>
 
-<details open>
-<summary><h3><code>ABOUT</code></h3></summary>
+<img src="assets/about.svg" width="100%" alt="ABOUT: I build systems that move beyond demos, from intelligent agents and LLM-powered workflows to production platforms and financial tools.  Currently working on procurement and auction platforms: scalable backend architecture, clean abstractions, reliable product engineering.  Outside work, I experiment with AI agents, automation, personal finance systems and emerging AI infrastructure, and document what I learn."/>
 
-I build systems that move beyond demos, from intelligent agents and LLM-powered workflows to production platforms and financial tools.
+<img src="assets/what-i-do.svg" width="100%" alt="WHAT I DO: AI &amp; AGENTS   LLM apps, RAG, agentic workflows, AI automation BACKEND       APIs, PostgreSQL, data modeling, system architecture FRONTEND      React, Next.js, component systems, performance AUTOMATION    n8n, APIs, integrations, AI-powered workflows PRODUCT       Ideas → systems → products people can actually use"/>
 
-Currently working on **procurement and auction platforms**: scalable backend architecture, clean abstractions, reliable product engineering.
+<img src="assets/stack.svg" width="100%" alt="STACK: TypeScript / JavaScript / React / Next.js / Node.js / Express Prisma / PostgreSQL / Python / Flutter / Dart / Supabase Docker / Git / Figma / Vercel"/>
 
-Outside work, I experiment with **AI agents, automation, personal finance systems and emerging AI infrastructure**, and document what I learn.
-
-</details>
-
-<details>
-<summary><h3><code>WHAT I DO</code></h3></summary>
-
-| Area | Focus |
-|---|---|
-| **AI & Agents** | LLM applications, RAG, agentic workflows, AI automation |
-| **Backend** | APIs, PostgreSQL, data modeling, system architecture |
-| **Frontend** | React, Next.js, component systems, performance |
-| **Automation** | n8n, APIs, integrations, AI-powered workflows |
-| **Product** | Ideas → systems → products people can actually use |
-
-</details>
-
-<details>
-<summary><h3><code>STACK</code></h3></summary>
-
-`TypeScript` `JavaScript` `React` `Next.js` `Node.js` `Express` `Prisma` `PostgreSQL` `Python` `Flutter` `Dart` `Supabase` `Docker` `Git` `Figma` `Vercel`
-
-</details>
-
-<details>
-<summary><h3><code>BUILDING NOW</code></h3></summary>
-
-- **AI Agents:** tool use, context management, memory, reliable LLM workflows.
-- **AI Personal CFO:** helps people understand their money, analyze spending and decide better.
-- **Automation Infrastructure:** practical AI + automation with n8n, APIs and LLMs.
-- **Product Engineering:** architecture, backend, frontend, deployment and everything between.
-
-</details>
-
-### `SELECTED WORK`
+<img src="assets/building.svg" width="100%" alt="BUILDING NOW: AI AGENTS    Tool use, context, memory, reliable LLM workflows. AI CFO       Helps people understand money and decide better. AUTOMATION   Practical AI workflows with n8n, APIs and LLMs. PRODUCT      Architecture, backend, frontend, deployment."/>
 
 <img src="assets/work-cfo.svg" width="100%" alt="AI Personal CFO: turns financial data into useful insights and actionable decisions. Python, FastAPI, PostgreSQL, LLMs, AI Agents."/>
 
 <img src="assets/work-procurement.svg" width="100%" alt="Procurement and Auction Platform: production workflows with scalable architecture and reliable backend systems. TypeScript, React, Next.js, Node.js, Prisma, PostgreSQL."/>
 
-<details>
-<summary><h3><code>HOW I THINK</code></h3></summary>
+<img src="assets/how-i-think.svg" width="100%" alt="HOW I THINK: Build useful things. Keep the architecture simple. Ship. Learn. Iterate.  I care less about something that looks impressive in a README and more about something that works in the real world."/>
 
-> **Build useful things. Keep the architecture simple. Ship. Learn. Iterate.**
-
-I care less about something that looks impressive in a README and more about something that **works in the real world**.
-
-</details>
-
-<details>
-<summary><h3><code>BEYOND CODE</code></h3></summary>
-
-AI, business, finance, products, systems, personal growth. I like understanding how things work, then figuring out how they can work better.
-
-</details>
+<img src="assets/beyond-code.svg" width="100%" alt="BEYOND CODE: AI / Business / Finance / Products / Systems / Personal Growth  I like understanding how things work, then figuring out how they can work better."/>
 
 <a href="https://divydoesnotcode-portfolio-livid-beta.vercel.app"><img src="assets/footer.svg" width="100%" alt="Let us build something interesting. Explore my work."/></a>
